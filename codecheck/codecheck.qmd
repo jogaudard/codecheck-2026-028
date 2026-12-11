@@ -147,7 +147,7 @@ codecheck::latex_summary_of_manifest(metadata, manifest_df, root)
 gitInfo <- codecheck::get_git_info(root)
 ```
 
-The GitHub repo `r gitInfo`.
+<!-- The GitHub repo `r gitInfo`. -->
 
   - Did the codecheck in a container to use R 4.3.0
   - emmeans 1.8.5 has unresolved dependencies and cannot be installed, proceeding with v1.8.6
